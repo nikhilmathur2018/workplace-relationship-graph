@@ -1,0 +1,22 @@
+/* Root layout */
+.graph-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background: #020617;
+}
+
+/* Graph takes remaining space */
+.graph-container {
+  flex: 1;
+  height: 100%;
+}
+
+/* ReactFlow must have height */
+.react-flow {
+  height: 100%;
+  width: 100%;
+}
+
+
+
